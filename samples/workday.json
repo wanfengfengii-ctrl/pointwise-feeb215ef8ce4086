@@ -1,0 +1,18 @@
+{
+  "materials": [
+    {"material_id": "voice-a", "version": "v1", "name": "码头初班", "summary": "整理员记录清晨渡船启航、摆渡人报站及最早一班的上船次序。"},
+    {"material_id": "voice-b", "version": "v1", "name": "街市声音", "summary": "整理员摘录街市开张时的叫卖声和摊主对旧街布局的讲述。"},
+    {"material_id": "voice-c", "version": "v1", "name": "河岸新路", "summary": "整理员汇集居民对河岸步道通行及新旧码头衔接的回忆。"}
+  ],
+  "catalog": {
+    "book_id": "river",
+    "root": "R",
+    "chapters": [
+      {"chapter_id": "R", "title": "青河讲读册", "material": null},
+      {"chapter_id": "A", "title": "渡船", "material": {"material_id": "voice-a", "version": "v1"}},
+      {"chapter_id": "B", "title": "街市", "material": {"material_id": "voice-b", "version": "v1"}},
+      {"chapter_id": "C", "title": "河岸", "material": {"material_id": "voice-c", "version": "v1"}}
+    ],
+    "edges": [["A", "R"], ["B", "R"], ["C", "R"]]
+  }
+}
